@@ -1,2 +1,2 @@
-# claude_skills_public
+# Public Claude skills
 Repository of public sharable Claude skills
